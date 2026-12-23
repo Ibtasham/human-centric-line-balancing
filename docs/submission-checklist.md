@@ -24,8 +24,13 @@ Research Article. Limit: up to 9,000 words (safe ceiling; treat as hard cap). Un
 ## Declarations
 - Funding: no external funding, self-funded.
 - Conflicts of interest: none.
-- Data availability: code and results in the repository.
+- Data availability: code and results in the repository (https://github.com/Ibtasham/human-centric-line-balancing).
 - Author contributions: single author.
+
+## Repository and release
+- Repository: https://github.com/Ibtasham/human-centric-line-balancing
+- Release (tag final): https://github.com/Ibtasham/human-centric-line-balancing/releases/tag/final
+- Complete archive: https://github.com/Ibtasham/human-centric-line-balancing/releases/download/final/ibta-line-balancing-full.zip
 
 ## Files to upload
 - Manuscript (artifact export) as the main file.
@@ -43,7 +48,7 @@ Research Article. Limit: up to 9,000 words (safe ceiling; treat as hard cap). Un
 6. Enter author details: name, affiliation, email, ORCID (https://orcid.org/0009-0008-8641-9289), corresponding author flag.
 7. Funding: "This research received no external funding. It was self-funded by the author."
 8. Conflicts of interest: "The author declares no conflict of interest."
-9. Data availability: "Code and results are in the project repository."
+9. Data availability: "Code and results are in the project repository (https://github.com/Ibtasham/human-centric-line-balancing)."
 10. Author contributions: "Single author; all work by Md Ibtashamur Rahman."
 11. Upload files in this order: main manuscript (manuscript.docx or .pdf), cover letter (docs/cover-letter.md), figures (Figure1.png to Figure4.png), supplementary data and scripts.
 12. Confirm declarations and submit.
