@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Local / editor
+.env
+.DS_Store
+*.log
+
+# Build artifacts
+__pycache__/
+*.pyc
