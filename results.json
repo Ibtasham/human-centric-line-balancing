@@ -1,0 +1,168 @@
+{
+  "S1_classical": {
+    "stations": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        7,
+        8,
+        9,
+        10
+      ]
+    ],
+    "workers": [
+      "W3",
+      "W2",
+      "W1"
+    ],
+    "C_design": 53.76,
+    "C_real": 61.2436,
+    "C_wc": 53.76,
+    "fatigue": 0.5545,
+    "fatigue_station": 0,
+    "E": 2.5372,
+    "E_station": 2,
+    "slack": 5.6
+  },
+  "S2_ergo": {
+    "stations": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        7,
+        8,
+        9,
+        10
+      ]
+    ],
+    "workers": [
+      "W1",
+      "W2",
+      "W3"
+    ],
+    "C_design": 64.0,
+    "C_real": 73.7451,
+    "C_wc": 64.0,
+    "fatigue": 0.606,
+    "fatigue_station": 2,
+    "E": 2.1312,
+    "E_station": 2,
+    "slack": 22.0
+  },
+  "S_joint_strict": null,
+  "S3_robust": {
+    "stations": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        7,
+        8,
+        9,
+        10
+      ]
+    ],
+    "workers": [
+      "W1",
+      "W2",
+      "W3"
+    ],
+    "C_design": 64.0,
+    "C_real": 73.7451,
+    "C_wc": 71.68,
+    "fatigue": 0.606,
+    "fatigue_station": 2,
+    "E": 2.1312,
+    "E_station": 2,
+    "slack": 22.0
+  },
+  "S3_nominal": {
+    "stations": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        7,
+        8,
+        9,
+        10
+      ]
+    ],
+    "workers": [
+      "W1",
+      "W2",
+      "W3"
+    ],
+    "C_design": 64.0,
+    "C_real": 73.7451,
+    "C_wc": 64.0,
+    "fatigue": 0.606,
+    "fatigue_station": 2,
+    "E": 2.1312,
+    "E_station": 2,
+    "slack": 22.0
+  },
+  "S0_fatigue_only": {
+    "stations": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        7,
+        8,
+        9,
+        10
+      ]
+    ],
+    "workers": [
+      "W3",
+      "W2",
+      "W1"
+    ],
+    "C_design": 53.76,
+    "C_real": 61.2436,
+    "C_wc": 53.76,
+    "fatigue": 0.5545,
+    "fatigue_station": 0,
+    "E": 2.5372,
+    "E_station": 2,
+    "slack": 5.6
+  }
+}

@@ -1,0 +1,15 @@
+metric,source,value
+simplified_compliant_M1_M2_designs,synthetic,75
+simplified_compliant_M1_M2_designs,benchmark,24
+also_pass_full_ocra_acceptable_band,synthetic,75
+also_pass_full_ocra_acceptable_band,benchmark,24
+max_miss_above_2.2,synthetic,0.0
+max_miss_above_2.2,benchmark,0.0
+spearman_simplified_vs_full_ocra,synthetic,0.602
+spearman_simplified_vs_full_ocra,benchmark,-0.001
+mean_full_ocra_M0,synthetic,1.576
+mean_full_ocra_M1,synthetic,1.446
+mean_full_ocra_M2,synthetic,1.436
+mean_full_ocra_M0,benchmark,1.367
+mean_full_ocra_M1,benchmark,1.296
+mean_full_ocra_M2,benchmark,1.287
