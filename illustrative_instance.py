@@ -260,7 +260,7 @@ if __name__ == "__main__":
             continue
         clean[k] = {kk: (round(vv, 4) if isinstance(vv, float) else vv)
                     for kk, vv in v.items()}
-    json.dump(clean, open("results.json", "w"), indent=2)
-    json.dump(frontier, open("frontier.json", "w"), indent=2)
-    json.dump(robust_curve, open("robustness.json", "w"), indent=2)
-    print("\nwrote results.json, frontier.json, robustness.json")
+    json.dump(clean, open("results/illustrative_results.json", "w"), indent=2)
+    json.dump(frontier, open("results/illustrative_frontier.json", "w"), indent=2)
+    json.dump(robust_curve, open("results/illustrative_robustness.json", "w"), indent=2)
+    print("\nwrote results/illustrative_results.json, results/illustrative_frontier.json, results/illustrative_robustness.json")
